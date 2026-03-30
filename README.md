@@ -45,6 +45,6 @@ int maxProfit(vector<int>& prices) {
 📝 ExampleInput:
 * prices = [7, 1, 5, 3, 6, 4]
 * Execution:Buy at 1, Sell at 6.
-* Profit: $6 - $1 = 5$.
+* Profit: $6 - $1 = $5.
 * Output: 5
 
